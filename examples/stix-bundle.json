@@ -1,0 +1,10 @@
+{"type":"bundle","id":"bundle--1","objects":[
+ {"type":"intrusion-set","id":"intrusion-set--a","name":"Volt Typhoon","aliases":["BRONZE SILHOUETTE"]},
+ {"type":"intrusion-set","id":"intrusion-set--b","name":"Shadow Panda Test","aliases":["SPT"],"description":"Test actor"},
+ {"type":"identity","id":"identity--s","name":"x","sectors":["energy"]},
+ {"type":"relationship","id":"relationship--1","relationship_type":"targets","source_ref":"intrusion-set--b","target_ref":"identity--s"},
+ {"type":"indicator","id":"indicator--1","pattern":"[ipv4-addr:value = '198.51.100.7'] OR [domain-name:value = 'c2.shadow.test']","pattern_type":"stix","valid_from":"2026-10-14T00:00:00Z","confidence":70},
+ {"type":"indicator","id":"indicator--2","pattern":"[file:hashes.'SHA-256' = 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa']","pattern_type":"stix","valid_from":"2026-10-17T00:00:00Z"},
+ {"type":"relationship","id":"relationship--2","relationship_type":"indicates","source_ref":"indicator--1","target_ref":"intrusion-set--b"},
+ {"type":"relationship","id":"relationship--3","relationship_type":"indicates","source_ref":"indicator--2","target_ref":"intrusion-set--a"}
+]}

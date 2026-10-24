@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Threat Actor Analytics</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232a78d6' stroke-width='2'%3E%3Cpath d='M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3z"/><circle cx="12" cy="11" r="3"/></svg>
+      <span>Threat Actor Analytics</span>
+    </div>
+    <nav>
+      <a href="#/overview" data-nav="overview">Overview</a>
+      <a href="#/actors" data-nav="actors">Actors</a>
+      <a href="#/indicators" data-nav="indicators">Indicators</a>
+      <a href="#/sources" data-nav="sources">Sources</a>
+      <a href="/docs" target="_blank" rel="noopener">API</a>
+    </nav>
+    <div class="spacer"></div>
+    <div class="tools">
+      <button id="api-key-btn" class="small" title="Set the X-API-Key used for write actions">API key</button>
+      <button id="theme-btn" class="small" title="Toggle light/dark theme" aria-label="Toggle theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></button>
+    </div>
+  </header>
+  <main id="view" aria-live="polite"></main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

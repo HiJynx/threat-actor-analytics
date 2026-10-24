@@ -1,0 +1,8 @@
+{"source":"internal_soc","actors":[{"name":"Fancy Bear","country":"RU","motivation":"espionage","target_sectors":["Government","Defense"],"target_countries":["UA","US"]}],
+ "indicators":[
+  {"type":"ipv4","value":"185.220.101.45:443","actors":["Fancy Bear"],"confidence":90,"first_seen":"2026-10-15T10:00:00Z"},
+  {"type":"domain","value":"Evil-Update.EXAMPLE.com.","tags":["Sofacy","phishing"],"first_seen":"2026-10-16T08:00:00Z"},
+  {"type":"sha256","value":"E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855","malware":"CHOPSTICK"},
+  {"type":"md5","value":"not-a-hash"},
+  {"type":"url","value":"http://203.0.113.9/payload.bin","actors":["Unknown"],"malware":"Cobalt Strike"}
+ ]}
